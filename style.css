@@ -1,0 +1,33 @@
+body{
+    border: 2px solid rgb(0, 0, 0);
+    font-family: 'Dancing Script', cursive;
+    padding: 15px;
+    text-align: left;
+    margin: 15px;
+    border-radius: 15px;
+    background-color: #f0f0f0;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+.p1{
+color: greenyellow;
+}
+#skills{
+    color: greenyellow;
+}
+#edu{
+    color: greenyellow;
+}
+.p2{
+    color: rgb(9, 178, 190);
+}
+#exp{
+    color: greenyellow;
+}
+.p3{
+    color: rgb(9, 178, 190);
+}
+.p4{
+    color: rgb(9, 178, 190);
+}
+
